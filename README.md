@@ -1,6 +1,6 @@
 # Alfred Vipin
 
-Embedded systems, RF and FPGA hardware.
+Embedded systems, RF, FPGA hardware, LLMs, ML and NNs.
 
 [GitHub](https://github.com/nihcoc) · [Instagram](https://www.instagram.com/alf.rde/)
 
